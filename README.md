@@ -23,7 +23,5 @@ Currently exploring Python, PyTorch, and the fundamentals of machine learning an
 
 ### Connect
 - GitHub: [@prajwalk0](https://github.com/prajwalk0)
-- LinkedIn: [LinkedIn Profile]
-om/prajwalk0)
-- LinkedIn: [Add your LinkedIn URL]
-- Email: [Add your professional email]
+- LinkedIn: https://www.linkedin.com/in/prajwal-katwal/
+- Email: prajwolk123@gmail.com
