@@ -17,6 +17,7 @@ Currently exploring Python, PyTorch, and the fundamentals of machine learning an
 
 ### Languages & Tools
 - Python
+- C#
 - PyTorch
 - Scikit-learn
 - Git
